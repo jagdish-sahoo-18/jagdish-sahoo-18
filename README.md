@@ -1,14 +1,14 @@
-﻿# Jagdish Sahoo
+# Jagdish Sahoo
 
-Personal portfolio in an illustrated editorial style, introducing Jagdish Sahoo and highlighting photography, Muay Thai, running, geopolitics, and reading.
+Personal portfolio for Jagdish Sahoo, highlighting photography, Muay Thai, running, reading, and geopolitics.
 
 ## GitHub Pages
 
-This repository is `jagdish-sahoo-18/jagdish-sahoo-18`. Publish from the `main` branch and repository root in Settings → Pages. The expected site address is https://jagdish-sahoo-18.github.io/.
+The site is served from the root of the `jagdish-sahoo-18` repository. The project URL is https://jagdish-sahoo-18.github.io/jagdish-sahoo-18/.
 
 ## Editing
 
 - `index.html` contains the content and custom SVG illustrations.
 - `styles.css` contains the reference-inspired layout and styling.
 - `script.js` handles the responsive navigation menu.
-- `fonts/` and `images/icons.svg` provide local type and the GitHub icon.
+- `fonts/` and `images/icons.svg` provide local type and icons.
